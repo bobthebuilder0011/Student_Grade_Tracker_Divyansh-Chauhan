@@ -1,0 +1,199 @@
+.container {
+  max-width: 860px;
+  margin: 36px auto;
+  padding: 0 16px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.header h1 {
+  color: #0f4c81;
+  font-size: 30px;
+  margin-bottom: 6px;
+}
+
+.header p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 22px 24px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+  margin-bottom: 18px;
+}
+
+.student-form h2 {
+  font-size: 18px;
+  color: #0f4c81;
+  margin-bottom: 12px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+input,
+select {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.form-row input {
+  flex: 1;
+}
+
+.error-box {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.stats {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+.lifecycle-note {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 14px;
+}
+
+.student-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.student-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px;
+  border-radius: 8px;
+  border-left: 5px solid #94a3b8;
+}
+
+.student-item.passed {
+  background: #f0fdf4;
+  border-left-color: #16a34a;
+}
+
+.student-item.failed {
+  background: #fef2f2;
+  border-left-color: #dc2626;
+}
+
+.student-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.status-badge {
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+.status-badge.passed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.failed {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.student-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.grade-pill {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.grade-input {
+  width: 80px;
+}
+
+.inline-err {
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.btn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #0f4c81;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background: #e2e8f0;
+  color: #0f172a;
+}
+
+.btn-danger {
+  background: #dc2626;
+  color: #ffffff;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #64748b;
+  padding: 20px 0;
+}
+
+@media (max-width: 640px) {
+  .form-row,
+  .toolbar,
+  .student-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
